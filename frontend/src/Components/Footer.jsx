@@ -16,7 +16,7 @@ const Footer = () => {
       <div className="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
         {/* Company Description */}
         <div>
-          <h5 className="text-primary mb-1">DR. FAZAL HERBIOTICS</h5>
+          <h5 className="text-primary mb-1">DR. HERBIOTICS</h5>
           <p className="mb-0 small">
             Bringing you the best products for your well-being. Designed with care, delivered with love.
           </p>

@@ -1,10 +1,10 @@
 import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import { motion } from "framer-motion";
-import carousel1 from "../Assets/shop1.PNG";
-import carousel2 from "../Assets/shop3.PNG";
-import carousel3 from "../Assets/shop2.PNG";
-import carousel4 from "../Assets/shop4.PNG";
+import carousel1 from "../Assets/Carousel2.png";
+import carousel2 from "../Assets/carousel3.png";
+import carousel3 from "../Assets/Carousel2.png";
+import carousel4 from "../Assets/carousel3.png";
 const Shop = () => {
   const [products, setProducts] = useState([]);
   const [filteredProducts, setFilteredProducts] = useState([]);

@@ -35,20 +35,20 @@ const About = () => {
           {/* Heading */}
           <FadeInSection>
             <h1 className="text-center fw-bold mb-4 text-success display-6 display-md-4">
-              <FaLeaf className="me-2" /> About Dr. Fazal Herbiotics
+              <FaLeaf className="me-2" /> About Dr. Herbiotics
             </h1>
           </FadeInSection>
 
           {/* Intro */}
           <FadeInSection delay={0.1}>
             <p className="text-center fs-5">
-              <strong>Prof. Dr. Fazal Mabood</strong> founded Dr. Fazal Herbiotics in Swat, Pakistan. With decades of herbal medicine expertise, he blends traditional plant wisdom with cutting-edge science.
+              <strong>Prof. Dr. Fazal Mabood</strong> founded Dr. Herbiotics. With decades of herbal medicine expertise, he blends traditional plant wisdom with cutting-edge science.
             </p>
           </FadeInSection>
 
           <FadeInSection delay={0.15}>
             <p className="text-center ">
-            	<strong>Dr. Fazal Herbiotics</strong>, are committed to empowering health and vitality through the time-tested wisdom of traditional herbs, blended with modern scientific research. 
+            	<strong>Dr.Herbiotics</strong>, are committed to empowering health and vitality through the time-tested wisdom of traditional herbs, blended with modern scientific research. 
             </p>
           </FadeInSection>
 

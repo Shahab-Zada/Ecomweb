@@ -87,18 +87,18 @@ export default function FeedbackForm() {
             </p>
             <ul className="list-unstyled fs-6">
               <li className="mb-2">
-                <FaPhoneAlt className="me-2 text-primary" /> +92 347 4363636
+                <FaPhoneAlt className="me-2 text-primary" /> +92 319 9001379
               </li>
               <li>
                 <FaEnvelope className="me-2 text-primary" /> Email Addresses:
                 <ul className="ms-4 mt-2">
                   {[
-                    "info@drfazalherbiotics.com",
-                    "mehboob86@yahoo.com",
-                    "mehboob@unizwa.edu.om",
-                    "cs@herbiotics.com.pk",
-                    "info@herbiotics.com.pk",
-                    "business@herbiotics.com.pk",
+                    "info@iotics.com",
+                    "me6@yahoo.com",
+                
+                    "cs@tics.com.pk",
+                    "info@tics.com.pk",
+                    "business@herbcs.com.pk",
                   ].map((email, idx) => (
                     <li
                       key={idx}
@@ -126,7 +126,7 @@ export default function FeedbackForm() {
             <p>Stay connected with us for latest updates, news, and offers.</p>
             <div className="d-flex gap-4 fs-3">
               <a
-                href="https://facebook.com/herbiotics"
+                href="#"
                 target="_blank"
                 rel="noreferrer"
                 className="text-primary"
@@ -134,7 +134,7 @@ export default function FeedbackForm() {
                 <FaFacebook />
               </a>
               <a
-                href="https://instagram.com/herbiotics"
+                href="#"
                 target="_blank"
                 rel="noreferrer"
                 className="text-danger"

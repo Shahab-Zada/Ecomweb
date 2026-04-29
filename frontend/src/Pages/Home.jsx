@@ -3,7 +3,7 @@ import {  useNavigate } from "react-router-dom";
 import { motion } from "framer-motion";
 import "bootstrap/dist/css/bootstrap.min.css";
 
-import carousel1 from "../Assets/carousel1.png";
+import carousel1 from "../Assets/carousel3.png";
 import carousel2 from "../Assets/Carousel2.png";
 import carousel3 from "../Assets/carousel3.png";
 
